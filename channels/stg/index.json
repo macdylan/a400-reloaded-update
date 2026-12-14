@@ -1,9 +1,21 @@
 {
   "schema": 1,
   "channel": "stg",
-  "updated_at": "2026-12-14T13:54:31Z",
-  "current": "Artisan_4.0.0_20261214",
+  "updated_at": "2026-12-14T15:13:57Z",
+  "current": "Artisan_4.0.1_20261214",
   "releases": [
+    {
+      "version": "Artisan_4.0.1_20261214",
+      "file": "fw/Artisan_4.0.1_20261214/Artisan_4.0.1_20261214_sc-only.bin",
+      "sha256": "e2946f80983e97b9df8c277ab394b300e52d4cd1f54e742fca7478098cc97258",
+      "size": 28562286,
+      "segments": [
+        "SC"
+      ],
+      "published_at": "2026-12-14T15:13:57Z",
+      "notes": {},
+      "pruned": false
+    },
     {
       "version": "Artisan_4.0.0_20261214",
       "file": "fw/Artisan_4.0.0_20261214/Artisan_4.0.0_20261214_sc-only.bin",
