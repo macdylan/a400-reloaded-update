@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "channel": "stg",
+  "generated_at": "2026-12-14T13:54:31Z",
+  "code": 0,
+  "msg": "",
+  "data": {
+    "new_version": {
+      "version": "Artisan_4.0.0_20261214",
+      "url": "https://macdylan.github.io/a400-reloaded-update/channels/stg/fw/Artisan_4.0.0_20261214/Artisan_4.0.0_20261214_sc-only.bin",
+      "package_size": 28558332,
+      "sha256": "49d6c933a0422abf683949e2e4e64f8cd7d4283bd2aef44d24fb7425369a7278",
+      "segments": [
+        "SC"
+      ],
+      "release_time": 1797256471,
+      "summary": [],
+      "change_log": {
+        "new_feature": [],
+        "improvement": [],
+        "bug_fixed": []
+      }
+    }
+  }
+}

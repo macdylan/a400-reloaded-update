@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "channel": "pub",
+  "generated_at": "2026-12-14T00:00:00Z",
+  "code": 0,
+  "msg": "",
+  "data": {
+    "new_version": {
+      "version": "",
+      "url": "",
+      "package_size": 0,
+      "change_log": {
+        "new_feature": [],
+        "improvement": [],
+        "bug_fixed": []
+      }
+    }
+  }
+}

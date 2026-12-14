@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "channel": "stg",
+  "updated_at": "2026-12-14T13:54:31Z",
+  "current": "Artisan_4.0.0_20261214",
+  "releases": [
+    {
+      "version": "Artisan_4.0.0_20261214",
+      "file": "fw/Artisan_4.0.0_20261214/Artisan_4.0.0_20261214_sc-only.bin",
+      "sha256": "49d6c933a0422abf683949e2e4e64f8cd7d4283bd2aef44d24fb7425369a7278",
+      "size": 28558332,
+      "segments": [
+        "SC"
+      ],
+      "published_at": "2026-12-14T13:54:31Z",
+      "notes": {},
+      "pruned": false
+    }
+  ]
+}
