@@ -1,0 +1,38 @@
+{
+  "schema": 2,
+  "updated_at": "2026-12-15T14:40:17Z",
+  "current": "Artisan_4.0.2_20261215",
+  "releases": [
+    {
+      "version": "Artisan_4.0.2_20261215",
+      "file": "fw/Artisan_4.0.2_20261215/Artisan_4.0.2_20261215_full.bin",
+      "sha256": "fc6b5c9c343fa7c083d4f38f558e516d0713a20276a45a4bd814a8e56fa9e844",
+      "size": 29076855,
+      "segments": [
+        "EM",
+        "MC",
+        "SC"
+      ],
+      "published_at": "2026-12-15T14:40:17Z",
+      "notes": {
+        "change_log": {
+          "zh": {
+            "new_feature": [
+              "first release"
+            ],
+            "improvement": [],
+            "bug_fixed": []
+          },
+          "en": {
+            "new_feature": [
+              "first release"
+            ],
+            "improvement": [],
+            "bug_fixed": []
+          }
+        }
+      },
+      "pruned": false
+    }
+  ]
+}
