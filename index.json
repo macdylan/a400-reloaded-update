@@ -1,8 +1,55 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-15T14:40:17Z",
-  "current": "Artisan_4.0.2_20261215",
+  "updated_at": "2026-12-22T21:26:29Z",
+  "current": "Artisan_4.0.3_20261223",
   "releases": [
+    {
+      "version": "Artisan_4.0.3_20261223",
+      "file": "fw/Artisan_4.0.3_20261223/Artisan_4.0.3_20261223_full.bin",
+      "sha256": "1518feadf094e27c2d5f44b4625aa44ebb964d35d5313b8969439b4b2dc70b5d",
+      "size": 29255305,
+      "segments": [
+        "EM",
+        "MC",
+        "SC"
+      ],
+      "published_at": "2026-12-22T21:26:29Z",
+      "notes": {
+        "change_log": {
+          "zh": {
+            "new_feature": [
+              "固件升级失败时显示步骤、原因和错误码",
+              "新增网床状态提醒，并在开始打印前校验实测网床状态",
+              "XY 校准按配置注入打印参数，并加强退出安全",
+              "PA Profile 弹窗会按当前可用材质动态筛选档案"
+            ],
+            "improvement": [],
+            "bug_fixed": [
+              "修复设置页在相同版本时仍提示升级的问题",
+              "修复 Wi-Fi 图标不能真实反映连接状态和信号强度的问题",
+              "修复升级失败时可能出现重复错误弹窗、以及部分本地错误被误报为固件错误码的问题",
+              "修复主控串口缓冲、Flash 擦写返回值、内存分配、任务超时等稳定性问题"
+            ]
+          },
+          "en": {
+            "new_feature": [
+              "Shows the failed step, reason, and error code when a firmware update fails",
+              "Adds bed mesh status reminders and verifies the measured bed mesh before starting a print",
+              "Injects configured print parameters during XY calibration and improves exit safety",
+              "The PA Profile dialog now filters profiles by currently available materials"
+            ],
+            "improvement": [],
+            "bug_fixed": [
+              "Fixed the settings page prompting for an update when the installed version is already the same",
+              "Fixed the Wi-Fi icon not reflecting actual connection status and signal strength",
+              "Fixed duplicate error dialogs on update failure and some local errors being misreported as firmware error codes",
+              "Fixed controller stability issues in serial buffering, flash erase/write return values, memory allocation, and task timeouts"
+            ]
+          }
+        }
+      },
+      "pruned": false
+    },
     {
       "version": "Artisan_4.0.2_20261215",
       "file": "fw/Artisan_4.0.2_20261215/Artisan_4.0.2_20261215_full.bin",
